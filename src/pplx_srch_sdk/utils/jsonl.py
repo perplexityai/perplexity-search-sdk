@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
-import orjson
+import meteorjson as orjson
 
 from pplx_srch_sdk.utils._output_dir import resolve_output_root
 
