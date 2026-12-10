@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pplx_srch_sdk"
-version = "0.2.0"
+version = "0.2.1"
 description = "Perplexity Search SDK for Python — web search and content snippets"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
-dependencies = ["orjson>=3.9,<4"]
+dependencies = ["meteorjson==3.13.0"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Rust",
